@@ -1,0 +1,55 @@
+:root {
+  --primary: #2f6fed;
+  --primary-dark: #1f4fc4;
+  --bg: #f4f7fb;
+  --card-bg: #ffffff;
+  --text: #1c2333;
+  --text-muted: #6b7385;
+  --border: #e3e8f0;
+  --danger: #e0523f;
+  --success: #2ba876;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); }
+
+.navbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 32px; background: var(--card-bg); border-bottom: 1px solid var(--border);
+}
+.navbar .brand { font-weight: 700; font-size: 1.25rem; color: var(--primary); }
+.nav-links a { margin: 0 14px; color: var(--text); text-decoration: none; font-weight: 500; }
+.nav-links a:hover { color: var(--primary); }
+.nav-user { display: flex; align-items: center; gap: 12px; }
+.nav-user button { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+
+.auth-page { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+.auth-card { background: var(--card-bg); padding: 40px; border-radius: 12px; width: 380px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+.auth-card h1 { margin: 0 0 4px; }
+.auth-card .subtitle { color: var(--text-muted); margin-bottom: 20px; font-size: 0.9rem; }
+.auth-card label { display: block; margin: 12px 0 4px; font-size: 0.85rem; font-weight: 600; }
+.auth-card input { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem; }
+.auth-card button { width: 100%; margin-top: 20px; padding: 12px; background: var(--primary); color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.switch-auth { text-align: center; margin-top: 16px; font-size: 0.85rem; color: var(--text-muted); }
+.error-banner { background: #fde8e5; color: var(--danger); padding: 10px 12px; border-radius: 8px; font-size: 0.85rem; }
+
+.dashboard, .medications-page, .health-log-page { max-width: 900px; margin: 32px auto; padding: 0 20px; }
+.stat-cards { display: flex; gap: 16px; margin: 20px 0; }
+.stat-card { background: var(--card-bg); border-radius: 12px; padding: 20px 28px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.stat-number { display: block; font-size: 2rem; font-weight: 700; color: var(--primary); }
+.stat-label { color: var(--text-muted); font-size: 0.85rem; }
+
+.med-list { list-style: none; padding: 0; }
+.med-list li { background: var(--card-bg); padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+
+.med-form, .health-form { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+.med-form input, .med-form select, .health-form input, .health-form select {
+  padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px;
+}
+.med-form button, .health-form button { background: var(--primary); color: white; border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+
+.med-table { width: 100%; border-collapse: collapse; background: var(--card-bg); border-radius: 10px; overflow: hidden; }
+.med-table th, .med-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+.med-table th { background: #eef2fb; font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); }
+
+.chart-wrapper { background: var(--card-bg); padding: 20px; border-radius: 12px; margin-top: 20px; }

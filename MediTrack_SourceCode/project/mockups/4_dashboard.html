@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="navbar clearfix">
+  <div class="brand">💊 MediTrack</div>
+  <div class="nav-links">
+    <a class="active" href="#">Dashboard</a><a href="#">Medications</a><a href="#">Health Log</a>
+  </div>
+  <div class="nav-user">
+    <div class="avatar">AK</div>
+    <span>Ayush Kumar</span>
+    <button>Logout</button>
+  </div>
+</div>
+
+<div class="page">
+  <h1>Hi Ayush, here's your day</h1>
+  <p class="lead">Wednesday, 12 July 2026</p>
+
+  <div class="stat-cards clearfix">
+    <div class="stat-card">
+      <span class="stat-number">4</span>
+      <span class="stat-label">Active Medications</span>
+    </div>
+    <div class="stat-card green">
+      <span class="stat-number">86%</span>
+      <span class="stat-label">7-Day Adherence Rate</span>
+    </div>
+    <div class="stat-card orange">
+      <span class="stat-number">2</span>
+      <span class="stat-label">Doses Due Today</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">12</span>
+      <span class="stat-label">Health Logs This Month</span>
+    </div>
+  </div>
+
+  <section class="card">
+    <h2>Today's Medications</h2>
+    <ul class="med-list">
+      <li>
+        <div class="med-info"><strong>Metformin</strong><span>500mg · Twice Daily · 8:00 AM &amp; 8:00 PM</span></div>
+        <span class="pill taken">Taken 8:02 AM</span>
+      </li>
+      <li>
+        <div class="med-info"><strong>Amlodipine</strong><span>5mg · Once Daily · 9:00 AM</span></div>
+        <span class="pill pending">Pending</span>
+      </li>
+      <li>
+        <div class="med-info"><strong>Vitamin D3</strong><span>1 tablet · Weekly · Sunday 9:00 AM</span></div>
+        <span class="pill taken">Taken</span>
+      </li>
+      <li>
+        <div class="med-info"><strong>Atorvastatin</strong><span>10mg · Once Daily · 9:00 PM</span></div>
+        <span class="pill pending">Pending</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Recent Health Logs</h2>
+    <ul class="med-list">
+      <li class="clearfix"><div class="med-info"><strong>Weight</strong><span>Logged today, 7:30 AM</span></div><span class="plain-value">72.4 kg</span></li>
+      <li class="clearfix"><div class="med-info"><strong>Blood Pressure</strong><span>Logged yesterday, 8:00 PM</span></div><span class="plain-value">128/82 mmHg</span></li>
+      <li class="clearfix"><div class="med-info"><strong>Blood Sugar (Fasting)</strong><span>Logged yesterday, 7:00 AM</span></div><span class="plain-value">108 mg/dL</span></li>
+    </ul>
+  </section>
+</div>
+</body></html>

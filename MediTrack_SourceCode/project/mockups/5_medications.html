@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="navbar clearfix">
+  <div class="brand">💊 MediTrack</div>
+  <div class="nav-links">
+    <a href="#">Dashboard</a><a class="active" href="#">Medications</a><a href="#">Health Log</a>
+  </div>
+  <div class="nav-user">
+    <div class="avatar">AK</div>
+    <span>Ayush Kumar</span>
+    <button>Logout</button>
+  </div>
+</div>
+
+<div class="page">
+  <h1>My Medications</h1>
+  <p class="lead">Add a medication and set reminder times — MediTrack takes care of the rest.</p>
+
+  <section class="card">
+    <h2>Add New Medication</h2>
+    <div class="form-row clearfix">
+      <div class="form-group"><label>MEDICINE NAME</label><input value="Losartan"></div>
+      <div class="form-group"><label>DOSAGE</label><input value="50mg"></div>
+      <div class="form-group"><label>FREQUENCY</label>
+        <select><option>Once Daily</option><option selected>Twice Daily</option></select>
+      </div>
+      <div class="form-group"><label>REMINDER TIME</label><input value="08:00 AM"></div>
+      <button class="btn-primary">Add Medication</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Current Medications</h2>
+    <table class="med-table">
+      <thead><tr><th>Medicine</th><th>Dosage</th><th>Frequency</th><th>Reminder Times</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>Metformin</td><td>500mg</td><td>Twice Daily</td><td>8:00 AM, 8:00 PM</td><td><span class="pill taken">Active</span></td><td><button class="btn-outline">Remove</button></td></tr>
+        <tr><td>Amlodipine</td><td>5mg</td><td>Once Daily</td><td>9:00 AM</td><td><span class="pill taken">Active</span></td><td><button class="btn-outline">Remove</button></td></tr>
+        <tr><td>Vitamin D3</td><td>1 tablet</td><td>Weekly</td><td>Sunday 9:00 AM</td><td><span class="pill taken">Active</span></td><td><button class="btn-outline">Remove</button></td></tr>
+        <tr><td>Atorvastatin</td><td>10mg</td><td>Once Daily</td><td>9:00 PM</td><td><span class="pill taken">Active</span></td><td><button class="btn-outline">Remove</button></td></tr>
+        <tr><td>Azithromycin</td><td>250mg</td><td>Once Daily</td><td>—</td><td><span class="pill missed">Stopped</span></td><td><button class="btn-outline">Remove</button></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+</body></html>
